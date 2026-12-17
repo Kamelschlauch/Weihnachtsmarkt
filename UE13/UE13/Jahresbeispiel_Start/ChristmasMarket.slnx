@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChristmasMarket.Tests/ChristmasMarket.Tests.csproj" />
+  <Project Path="ChristmasMarket/ChristmasMarket.csproj" />
+</Solution>
